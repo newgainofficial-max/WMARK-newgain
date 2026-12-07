@@ -2,6 +2,8 @@
 
 # WMARK | Professional Barber Tools & Grooming Equipment
 
+![WMARK Global Barber Community](./wmark-global-barber-community.webp)
+
 **Craft Your Mark.**
 
 Founded in Shenzhen, China, in 2015, **WMARK** is an international brand specializing in professional barber tools and grooming equipment.
@@ -9,6 +11,8 @@ Founded in Shenzhen, China, in 2015, **WMARK** is an international brand special
 Backed by **NEW GAIN INDUSTRIAL LIMITED**, established in 2006, we deliver innovative, reliable, and high-performance grooming solutions to customers in over 100 countries.
 
 <br>
+
+![WMARK Company Showroom and R&D Facilities](./wmark-company-showroom-and-rd.webp)
 
 ## Why Choose WMARK?
 
@@ -40,6 +44,8 @@ Backed by **NEW GAIN INDUSTRIAL LIMITED**, established in 2006, we deliver innov
 </table>
 
 <br>
+
+![WMARK International Trade Shows](./wmark-global-trade-shows.webp)
 
 ## OEM & ODM Services
 
